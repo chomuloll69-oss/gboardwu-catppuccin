@@ -1,0 +1,11 @@
+/* Catppuccin Mocha - Gboard-style (crust bg, base keys, text labels) */
+@def web_color_bg #11111b;
+@def web_color_label #cdd6f4;
+@def web_color_label_white #cdd6f4;
+@def web_color_label_secondary #a6adc8;
+@def web_color_accent #cba6f7;
+@def web_color_accent_pressed #b4befe;
+@def web_color_key_bg #1e1e2e;
+@def web_color_key_bg_pressed #313244;
+@def web_color_secondary_key_bg #1e1e2e;
+@def web_color_secondary_key_bg_pressed #313244;
